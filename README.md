@@ -26,6 +26,15 @@ VGA Monitor ◀──[640x480 @ 60Hz]── Output BRAM ◀── Pipelined Filt
   - `median_filter.v` — 19-stage compare-and-swap (CAS) sorting network
   - `gaussian_filter.v` — `[1 2 1; 2 4 2; 1 2 1]` kernel using shift-and-add + `>> 4`
 
+## 🛠️ Software & Hardware Versions
+
+| Component | Exact Version / Model |
+| :--- | :--- |
+| **Xilinx Vivado** | `v2014.2 (64-bit)` (`image_filter.xpr`, Project v7.1) |
+| **Target FPGA Device** | `xc7a35tcpg236-1` (Vivado project) / **Xilinx Spartan-3E (Nexys-2)** (Report architecture) |
+| **MATLAB** | R2019b+ (`serialport`, `psnr`, Image Processing Toolbox) |
+| **UART / VGA** | `115200` baud RS232 · `640×480 @ 60 Hz` VGA |
+
 ## 📂 Repository Structure
 
 - `rtl/` — Synthesizable Verilog HDL modules (`top.v`, `line_buffer.v`, `avg_filter.v`, `median_filter.v`, `gaussian_filter.v`, `uart_rx.v`, `uart_tx.v`, `vga_controller.v`)
