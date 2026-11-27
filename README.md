@@ -4,7 +4,7 @@ A pipelined **FPGA hardware accelerator** for real-time Gaussian and impulse noi
 
 ## 📊 Visual & PSNR Results
 
-| Original Clean | Noisy Input (~22–25 dB) | Averaging (~29–33 dB) | Median (~30–34 dB) | Gaussian (~32–36 dB) |
+| Original Clean | Noisy Input (~22-25 dB) | Averaging (~29-33 dB) | Median (~30-34 dB) | Gaussian (~32-36 dB) |
 | :---: | :---: | :---: | :---: | :---: |
 | ![Clean](results/original_clean.png) | ![Noisy](results/original_noisy.png) | ![Averaging](results/result_averaging.png) | ![Median](results/result_median.png) | ![Gaussian](results/result_gaussian.png) |
 
