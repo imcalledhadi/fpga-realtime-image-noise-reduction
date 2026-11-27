@@ -44,5 +44,5 @@ VGA Monitor ◀──[640x480 @ 60Hz]── Output BRAM ◀── Pipelined Filt
 
 ## 👥 Authors
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [Portfolio](https://abdulhadi-portfolio.web.app/) · [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
 - **Muhammad Affan** (`FA23-BCE-057`)
