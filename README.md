@@ -22,9 +22,9 @@ VGA Monitor ◀──[640x480 @ 60Hz]── Output BRAM ◀── Pipelined Filt
 - **Throughput:** `1 pixel/clock` at **50 MHz** (~33 µs per `128×128` frame)
 - **Resource Utilization (Spartan-3E):** ~20% LUTs, 810 slices (17%), 10 BRAMs (50%), ~145 mW estimated power
 - **Hardware Filters Implemented:**
-  - `avg_filter.v` — 9-input parallel adder tree + shift-based division (`>> 3`)
-  - `median_filter.v` — 19-stage compare-and-swap (CAS) sorting network
-  - `gaussian_filter.v` — `[1 2 1; 2 4 2; 1 2 1]` kernel using shift-and-add + `>> 4`
+  - `avg_filter.v` - 9-input parallel adder tree + shift-based division (`>> 3`)
+  - `median_filter.v` - 19-stage compare-and-swap (CAS) sorting network
+  - `gaussian_filter.v` - `[1 2 1; 2 4 2; 1 2 1]` kernel using shift-and-add + `>> 4`
 
 ## 🛠️ Software & Hardware Versions
 
@@ -37,12 +37,12 @@ VGA Monitor ◀──[640x480 @ 60Hz]── Output BRAM ◀── Pipelined Filt
 
 ## 📂 Repository Structure
 
-- `rtl/` — Synthesizable Verilog HDL modules (`top.v`, `line_buffer.v`, `avg_filter.v`, `median_filter.v`, `gaussian_filter.v`, `uart_rx.v`, `uart_tx.v`, `vga_controller.v`)
-- `matlab/` — Host-side image preparation, serial UART transfer, timing, and PSNR analysis (`setup_image.m`, `compute_psnr_analysis.m`, `time_calculation.m`)
-- `results/` — Clean, noisy, and filtered output images + Xilinx synthesis screenshots
-- `docs/` — Full 17-page CEP Report (`DSD CEP - Report.pdf`) and presentation (`FPGA_Noise_Removal_CEP.pptx`)
+- `rtl/` - Synthesizable Verilog HDL modules (`top.v`, `line_buffer.v`, `avg_filter.v`, `median_filter.v`, `gaussian_filter.v`, `uart_rx.v`, `uart_tx.v`, `vga_controller.v`)
+- `matlab/` - Host-side image preparation, serial UART transfer, timing, and PSNR analysis (`setup_image.m`, `compute_psnr_analysis.m`, `time_calculation.m`)
+- `results/` - Clean, noisy, and filtered output images + Xilinx synthesis screenshots
+- `docs/` - Full 17-page CEP Report (`DSD CEP - Report.pdf`) and presentation (`FPGA_Noise_Removal_CEP.pptx`)
 
 ## 👥 Authors
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
 - **Muhammad Affan** (`FA23-BCE-057`)
